@@ -7,11 +7,11 @@
   "frame": {
     "version": "1",
     "name": "DeFiPulse BSC",
-    "homeUrl": "https://defipulse-bsc.com",
+    "homeUrl": "https://app-64800aeb-qtmk.vercel.app",
     "iconUrl": "https://defipulse-bsc.com/icon.png",
     "splashImageUrl": "https://defipulse-bsc.com/splash.png",
     "splashBackgroundColor": "#0F1419",
-    "webhookUrl": "https://defipulse-bsc.com/api/webhook",
+    "webhookUrl": "https://app-64800aeb-qtmk.vercel.app/api/webhook",
     "subtitle": "Optimize Your BSC DeFi Yields",
     "description": "Optimize Your BSC DeFi Yields & Manage All Your Assets in One Place. Automated yield aggregation, cross-protocol portfolio tracking, gas-optimized swapping, and smart liquidity provision.",
     "screenshotUrls": [
@@ -20,7 +20,13 @@
       "https://defipulse-bsc.com/screenshot3.png"
     ],
     "primaryCategory": "defi",
-    "tags": ["defi", "bsc", "yield", "staking", "portfolio"],
+    "tags": [
+      "defi",
+      "bsc",
+      "yield",
+      "staking",
+      "portfolio"
+    ],
     "heroImageUrl": "https://defipulse-bsc.com/hero.png",
     "tagline": "Maximize BSC DeFi Returns",
     "ogTitle": "DeFiPulse BSC - Optimize Your BSC DeFi Yields",

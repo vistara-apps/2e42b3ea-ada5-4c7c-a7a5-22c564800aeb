@@ -1,0 +1,14 @@
+{
+  "name": "DeFiPulse BSC",
+  "description": "DeFiPulse BSC is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://2e42b3ea-ada5-4c7c-a7a5-22c564800aeb.vercel.app",
+  "properties": {
+    "app": {
+      "name": "DeFiPulse BSC",
+      "description": "DeFiPulse BSC is a Base Mini App built with Zara.",
+      "url": "https://2e42b3ea-ada5-4c7c-a7a5-22c564800aeb.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
