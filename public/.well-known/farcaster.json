@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjkxNTIsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHgwMmVmNzkwRGQ3OTkzQTM1ZkQ4NDdDMDUzRURkQUU5NDBEMDU1NTk2In0",
+    "payload": "eyJkb21haW4iOiJkZWZpcHVsc2UtYnNjLmNvbSJ9",
+    "signature": "MHgxMGQwZGU4ZGYwZDUwZTdmMGIxN2YxMTU2NDI1MjRmZTY0MTUyZGU4ZGU1MWU0MThiYjU4ZjVmZmQxYjRjNDBiNGVlZTRhNDcwNmVmNjhlMzQ0ZGQ5MDBkYmQyMmNlMmVlZGY5ZGQ0N2JlNWRmNzMwYzUxNjE4OWVjZDJjY2Y0MDFj"
+  },
+  "frame": {
+    "version": "1",
+    "name": "DeFiPulse BSC",
+    "homeUrl": "https://defipulse-bsc.com",
+    "iconUrl": "https://defipulse-bsc.com/icon.png",
+    "splashImageUrl": "https://defipulse-bsc.com/splash.png",
+    "splashBackgroundColor": "#0F1419",
+    "webhookUrl": "https://defipulse-bsc.com/api/webhook",
+    "subtitle": "Optimize Your BSC DeFi Yields",
+    "description": "Optimize Your BSC DeFi Yields & Manage All Your Assets in One Place. Automated yield aggregation, cross-protocol portfolio tracking, gas-optimized swapping, and smart liquidity provision.",
+    "screenshotUrls": [
+      "https://defipulse-bsc.com/screenshot1.png",
+      "https://defipulse-bsc.com/screenshot2.png",
+      "https://defipulse-bsc.com/screenshot3.png"
+    ],
+    "primaryCategory": "defi",
+    "tags": ["defi", "bsc", "yield", "staking", "portfolio"],
+    "heroImageUrl": "https://defipulse-bsc.com/hero.png",
+    "tagline": "Maximize BSC DeFi Returns",
+    "ogTitle": "DeFiPulse BSC - Optimize Your BSC DeFi Yields",
+    "ogDescription": "Automated yield aggregation and portfolio management for Binance Smart Chain",
+    "ogImageUrl": "https://defipulse-bsc.com/og.png"
+  }
+}
